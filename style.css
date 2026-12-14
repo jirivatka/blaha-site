@@ -264,3 +264,8 @@ button.ring::before{content:"";position:absolute;inset:-12px;border-radius:50%}
   .facts .pill{display:inline-block;vertical-align:-2px;margin-right:8px;width:28px;height:13px}
 }
 .nw{white-space:nowrap}
+
+/* Apple Watch row: two screens shown as watch faces */
+.shot-watch{display:flex;gap:20px;justify-content:center}
+.shot-watch img{width:min(260px,calc(50% - 10px));height:auto;border-radius:52px}
+@media (max-width:640px){.shot-watch{gap:12px}.shot-watch img{border-radius:30px}}
